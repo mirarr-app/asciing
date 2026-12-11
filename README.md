@@ -17,7 +17,7 @@ Cycle wallpapers with `Super+Ctrl+Space` or `omarchy theme bg next` — the matc
 > **Why not `omarchy theme install`?** Omarchy intentionally drops `hyprland.lua` from git-cloned themes (detected by `.git/`) for security. Running `install.sh` copies the theme cleanly without `.git/` and installs the wallpaper-watcher hooks.
 
 ```bash
-git clone https://github.com/parsamrrelax/asciing.git
+git clone https://github.com/mirarr-app/asciing.git
 cd asciing
 ./install.sh
 ```
