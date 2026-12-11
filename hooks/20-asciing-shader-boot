@@ -1,0 +1,10 @@
+#!/bin/bash
+# Post-boot hook: if the active theme on boot is "asciing", start its wallpaper->shader watcher.
+set -u
+
+THEME_NAME=$(cat "$HOME/.local/state/omarchy/current/theme.name" 2>/dev/null || true)
+THEME_HOOK="$HOME/.config/omarchy/hooks/theme-set.d/20-asciing-shader"
+
+if [[ ${THEME_NAME,,} == "asciing" && -x $THEME_HOOK ]]; then
+  "$THEME_HOOK" asciing
+fi

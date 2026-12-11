@@ -1,0 +1,16 @@
+#!/bin/bash
+# Theme-set hook for the "asciing" theme: starts/stops the wallpaper->shader watcher service.
+set -u
+
+THEME_NAME="${1:-}"
+UNIT="asciing-bg-watch.service"
+WATCHER="$HOME/.config/omarchy/themes/asciing/watch-bg.sh"
+
+# Always stop any previous watcher service cleanly
+systemctl --user stop "$UNIT" >/dev/null 2>&1 || true
+systemctl --user reset-failed "$UNIT" >/dev/null 2>&1 || true
+
+if [[ ${THEME_NAME,,} == "asciing" && -x $WATCHER ]]; then
+  systemd-run --user --unit="$UNIT" --description="Asciing wallpaper shader switcher" \
+    "$WATCHER" >/dev/null 2>&1 || true
+fi
