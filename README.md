@@ -12,6 +12,7 @@ Cycle wallpapers with `Super+Ctrl+Space` or `omarchy theme bg next` — the matc
 2. **Swamp Duck (`2-swamp-duck-ascii`)** — A tiny shaded micro-ASCII yellow duck swimming slowly across an ASCII swamp pond with delicate concentric water ripples shining through windows.
 3. **Wind Meadow (`3-wind-meadow-ascii`)** — Directional 8-angle × 4-weight rotating 5×7 stroke ASCII inspired by [living-ascii](https://github.com/yusen-dev/living-ascii), with sunlit wind gusts sweeping across the meadow and windows.
 4. **Green Flames (`4-green-flames-ascii`)** — Turbulent curling green ASCII flames and rising embers burning along the bottom of the screen, softly shining through the bottom of windows.
+5. **Lightning Sky (`5-lightning-sky-ascii`)** — Moody midnight storm sky with brooding ASCII clouds, gentle diagonal rain, and slow-lingering random branching ASCII lightning bolts shining through windows.
 
 ## Install
 
